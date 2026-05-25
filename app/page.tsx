@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
+import { MessageCircle } from "lucide-react";
 import { Star, Users, Award, Zap, ArrowLeft } from 'lucide-react'
 import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
 

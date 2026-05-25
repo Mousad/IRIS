@@ -113,17 +113,7 @@ export default function UniversitiesPage() {
     founded: 1976,
     image: 'https://i.pinimg.com/1200x/42/9c/2f/429c2f068c2831b082215157f540d204.jpg'
   },
-  {
-    id: 10,
-    name: 'جامعة جنوب الوادي',
-    city: 'أسوان',
-    region: 'أسوان',
-    programs: 5,
-    acceptance: '32%',
-    ranking: '10',
-    founded: 2000,
-    image: 'https://i.pinimg.com/736x/c4/d8/03/c4d803124299023018aaa68e9da91966.jpg'
-  },
+ 
 ];
 
   const filteredUniversities = universities.filter(uni =>
